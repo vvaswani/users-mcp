@@ -51,13 +51,15 @@ Install dependencies:
 bun install
 ```
 
+## Usage
+
 Set the connection string:
 
 ```bash
 export DATABASE_URL=postgres://postgres:postgres@localhost:5432/mydb
 ```
 
-Then start the server:
+Start the server:
 
 ```bash
 bun server.ts
